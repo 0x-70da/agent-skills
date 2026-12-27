@@ -1,0 +1,73 @@
+# Interaction and structure
+
+Slop is not only visual. AI-built UI often has interaction patterns no real
+product would ship: stacked dialogs, jumping layouts, tiny click targets,
+missing hover states.
+
+## P1.3 — Never nest modals
+
+**Slop:** a dialog opening another dialog on top of it (confirm inside
+edit inside create), sometimes three deep, each dimming the last.
+**Fix:** one modal layer maximum. A sub-flow becomes: a step/view inside the
+same dialog, an inline expansion, a popover/menu for small choices, or a
+full page for real workflows. Destructive confirmation inside a dialog can
+swap the dialog's content instead of stacking a second one.
+**Grep:** dialog components rendering other dialog components; state like
+`confirmOpen` inside a modal component.
+
+## P1.7 — No layout shift
+
+**Slop:** content jumping as images load, fonts swap, or data arrives —
+buttons moving under the user's cursor, text reflowing.
+**Fix:** reserve space: aspect-ratio boxes or fixed dimensions for media,
+skeletons matching final layout (P1.10), min-heights for async regions.
+Check by loading the page on a throttled connection and watching for jumps
+(CLS). Shift is felt as cheapness even when users can't name it.
+
+## P1.8 — Make the full row clickable
+
+**Slop:** list rows that navigate, but only the small title link is
+clickable; the rest of the row is dead space.
+**Fix:** the whole row is the target (stretched-link pattern or row-level
+handler), with cursor and hover feedback (P3.5). Keep secondary actions
+(buttons/menus inside the row) independently clickable and stop their
+propagation. Keyboard focus must still land somewhere sensible.
+
+## P1.9 — Study real apps
+
+**Slop:** inventing patterns from scratch — a checkout, settings page, or
+table that works unlike any product users know, because the model improvised.
+**Fix:** before building a standard flow, look at how established products
+do it (the checkout, the settings layout, the empty state) and follow the
+convention users already learned. Novelty belongs in the product's value,
+not in where the save button sits. When reviewing AI output, "would a real
+app do it this way?" is the test.
+
+## P2.5 — Fix your scrollbar
+
+**Slop:** custom thin/colored/hidden scrollbars that fight the OS, panels
+that scroll invisibly with no affordance, double scrollbars (page + panel),
+scrollbars overlaying content.
+**Fix:** default OS scrollbar unless there is a strong reason; if styled,
+keep it visible, grabbable, and consistent everywhere. One scroll region
+per view where possible. Content must not hide under the scrollbar, and
+horizontal scrollbars on app pages are a bug, not a style.
+
+## P3.5 — Highlight rows on hover
+
+**Slop:** clickable rows/cards with no hover feedback — the user can't tell
+what is interactive.
+**Fix:** a clear hover background on interactive rows (and cursor pointer),
+consistent across lists. Hover is feedback, not decoration: non-interactive
+rows get none. Keep an equally clear focus-visible state for keyboard
+users; hover never replaces focus.
+
+## P3.6 — One primary button
+
+**Slop:** every action styled as primary — Edit, Download, Duplicate, and
+Send all solid black side by side, so nothing is *the* action.
+**Fix:** decide the one action the view exists for; it gets primary style.
+Everything else: secondary/outline, ghost, or menu items. In dialogs, the
+confirming action is primary and Cancel is quiet. If two actions truly
+compete, the view probably needs splitting, not two primaries.
+**Test:** squint — the eye should land on exactly one button.
