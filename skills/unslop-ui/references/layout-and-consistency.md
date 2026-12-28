@@ -54,3 +54,36 @@ align icon+text pairs, equal padding inside repeated components. Check by
 overlaying guides or scanning down each edge — misalignment of 2–4px is
 exactly what reads as "off" without users knowing why. Use the design
 system's spacing tokens; arbitrary margins (`mt-[13px]`) break the grid.
+
+## P4.1 — Make it feel like one app
+
+**Slop:** screens that each look generated separately — row heights, type
+sizes, button shapes/widths, and label styles drifting from page to page,
+so moving through the app feels like switching products. The umbrella rule
+over P2.10, P3.9, and P3.10.
+**Fix:** shared layout primitives: one header pattern, one row height/
+padding rhythm, one button shape and label style ("Book class", "Add
+booking", "Edit profile" — same component, same casing). Audit by putting
+screens side by side; anything that changes shape between screens without
+a reason is drift. Fix the shared component, not each screen.
+
+## P4.4 — Line up your numbers
+
+**Slop:** amounts left-aligned in a ragged column, so magnitudes can't be
+compared at a glance and totals don't line up with the rows they sum.
+**Fix:** numeric columns right-aligned (tabular figures where the font
+supports them, e.g. `tabular-nums`), decimals aligned, total in the same
+column. Applies to invoices, tables, prices, stats — any column of numbers
+meant to be scanned or compared. Left-align text, right-align numbers.
+
+## P4.10 — Match nested corners
+
+**Slop:** a square-cornered photo inside a rounded card, buttons with
+mismatched radii side by side (small radius next to a full pill) — corners
+chosen per element instead of as a system.
+**Fix:** concentric radii: inner radius = outer radius − padding, so nested
+corners curve in parallel. One radius scale for the app (card, button,
+input, chip each pick a step and keep it everywhere). When a card is
+rounded, its image/media corners are rounded to match.
+**Grep:** mixed `rounded-*` values on sibling buttons/cards; images inside
+rounded containers without their own rounding/overflow clipping.

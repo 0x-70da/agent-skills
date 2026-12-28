@@ -10,7 +10,7 @@ My collection of agent skills.
 | `react-hook-form-zod` | Forms with react-hook-form + Zod and native inputs: schemas, submission, server errors, field arrays |
 | `better-auth` | Better Auth with Express + Next.js + Drizzle: config, sessions, cookies/CORS, authorization, schema, upgrades |
 | `tailwind-shadcn` | Tailwind CSS v4 + shadcn/ui: design tokens, mobile-first, dark mode, RTL, cva variants, shadcn usage |
-| `unslop-ui` | Audit and fix AI-generated-looking UI: gradients/glows, emoji & sparkle icons, buzzword copy, fake data, inconsistent formats — 30 rules from @gkurttech's unslop series |
+| `unslop-ui` | Audit and fix AI-generated-looking UI: gradients/glows, emoji & sparkle icons, buzzword copy, fake data, inconsistent formats — 40 rules from @gkurttech's unslop series |
 
 ## Install
 

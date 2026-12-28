@@ -111,3 +111,32 @@ attention ("Water today", "Overdue") in red among neutral rows works
 *because* the rest is neutral.
 **Test:** for each colored element ask "what does this color tell the user?"
 No answer → neutral.
+
+## P4.5 — No arrows on buttons
+
+**Slop:** a trailing "→" on every button and link ("Get a quote →",
+"Book now →"), added to make plain buttons feel designed. Extends P2.8.
+**Fix:** buttons are just their label. Two arrows survive because they mean
+something: "↗" on links that leave the site/app, and a "›" chevron on rows
+that navigate deeper. Everything else loses the arrow.
+**Grep:** `→` inside button/link labels.
+
+## P4.7 — No grid backgrounds
+
+**Slop:** a faint blueprint/graph-paper grid (or dot grid) behind the hero
+or whole page — the landing-page cousin of the gradient (P2.1).
+**Fix:** plain background. If a section needs separation, use a surface
+color change or whitespace, not a pattern. A grid is only justified when
+the product itself is spatial (canvas, map, design tool) and the grid is
+functional.
+**Grep:** `background-image` with `linear-gradient` grid lines or
+`radial-gradient` dot patterns, `bg-[linear-gradient...]` utilities.
+
+## P4.9 — Number only real steps
+
+**Slop:** feature/benefit lists numbered "01 / 02 / 03" to look structured,
+when nothing is sequential — the numbers imply an order that does not exist.
+**Fix:** numbers only where order matters: real steps in a flow ("How it
+works" 1-2-3), ranked lists, ordered instructions. Feature lists get plain
+headings. Same logic as badges (P1.6): a marker used everywhere means
+nothing.

@@ -1,6 +1,6 @@
 # Audit checklist
 
-Run through all 30 rules for the pages/components in scope. Mark each
+Run through all 40 rules for the pages/components in scope. Mark each
 **pass**, **fix** (with file/component), or **n/a**. A rule passes only when
 checked on the rendered UI, not just in code.
 
@@ -14,6 +14,9 @@ checked on the rendered UI, not just in code.
 - [ ] P3.1 No drawn/gradient fake photos in photo slots
 - [ ] P3.2 No sparkles icon anywhere
 - [ ] P3.8 Borders: one containment level max, whitespace does the work
+- [ ] P4.5 No arrows on buttons (↗ external and › row chevrons excepted)
+- [ ] P4.7 No grid/dot-pattern backgrounds
+- [ ] P4.9 Numbers only on real steps, not feature lists
 - [ ] P1.6 Badges only on exceptions; normal states plain
 - [ ] P2.3 Live dots/pills only on genuinely live items, from real data
 - [ ] P3.4 Every colored element encodes meaning; rest is neutral
@@ -27,6 +30,8 @@ checked on the rendered UI, not just in code.
 - [ ] P2.9 No invented numbers, stats, counts, or ratings
 - [ ] P3.3 Dates and numbers formatted one way, via shared formatters
 - [ ] P3.7 No AI buzzwords (supercharge, seamlessly, elevate, unlock…)
+- [ ] P4.3 Errors name the specific cause and next action (no "Oops!")
+- [ ] P4.6 Labels in words customers know, no internal jargon
 
 ## Layout and consistency
 
@@ -35,6 +40,9 @@ checked on the rendered UI, not just in code.
 - [ ] P2.10 Same job = same component/control everywhere
 - [ ] P3.9 Same content width across pages of the same layout
 - [ ] P3.10 Edges, baselines, and padding aligned to the grid
+- [ ] P4.1 Screens share headers, rows, buttons — feels like one app
+- [ ] P4.4 Numeric columns right-aligned, decimals lined up
+- [ ] P4.10 Nested corners concentric; one radius scale
 
 ## Interaction and structure
 
@@ -45,6 +53,8 @@ checked on the rendered UI, not just in code.
 - [ ] P2.5 Scrollbar sane: visible, consistent, no double scroll
 - [ ] P3.5 Interactive rows highlight on hover (+ focus-visible)
 - [ ] P3.6 Exactly one primary button per view/section
+- [ ] P4.2 No toast for results already visible on screen
+- [ ] P4.8 No fade-in-everything entrance animation
 
 ## Fast grep sweep (candidates, confirm visually)
 
@@ -54,4 +64,5 @@ Submit | Confirm | seamlessly | supercharge | elevate | unlock
 text-\[ | mt-\[ | p-\[            (arbitrary values breaking the scale)
 emoji in components               (outside user content)
 hardcoded %, counts, "left", ratings in JSX/templates
+Something went wrong | Oops | successfully   (generic errors, filler toasts)
 ```

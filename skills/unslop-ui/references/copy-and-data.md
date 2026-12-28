@@ -74,3 +74,27 @@ hand-format.
 cutting-edge precision". If a word could appear in any product's landing
 page unchanged, it says nothing about this one — cut it.
 **Grep:** the word list above across UI strings and landing copy.
+
+## P4.3 — Say what went wrong
+
+**Slop:** "Oops! Something went wrong. Please try again later." — an error
+that names neither the problem nor the fix, often with a "Try again" button
+that will fail the same way.
+**Fix:** state the specific cause and the next action: "Your card expired
+in November. Pay with another card." + a "Change card" button. Mark the
+offending field, not just a banner. If the cause is genuinely unknown, say
+what the user can do (retry, check connection, contact support with a
+reference) instead of performing helplessness with "Oops!".
+**Grep:** `Something went wrong`, `Oops`, `Please try again later` in UI
+strings and error handlers.
+
+## P4.6 — Use words customers know
+
+**Slop:** internal/engineering vocabulary leaking into the UI — status
+labels, codes, and verbs from the codebase ("DISCONNECTED", "Initiate
+retrieval") that users must decode. Extends P1.4.
+**Fix:** translate every label into the user's words for the thing:
+"Charger — Unplugged", "Battery — 5 minutes left", "Send home". Durations
+as human time ("5 minutes left", not "04:57"), states as plain outcomes,
+buttons as the action the user intends. If a term needs a tooltip to
+explain, rename it instead.

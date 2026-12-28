@@ -13,9 +13,10 @@ renumbering existing rules.
 | 1 | https://x.com/gkurttech/status/2136014514784989589 | 2026-12-24 | P1.1–P1.10 |
 | 2 | https://x.com/gkurttech/status/2136422260567314558 | 2026-12-25 | P2.1–P2.10 |
 | 3 | https://x.com/gkurttech/status/2137095387035128179 | 2026-12-27 | P3.1–P3.10 |
+| 4 | https://x.com/gkurttech/status/2137453999968153607 | 2026-12-28 | P4.1–P4.10 |
 
-Last synced: 2026-12-27 (parts 1–3, 30 rules). Part 3 ends with "Follow for
-part 4", so more parts are expected.
+Last synced: 2026-12-28 (parts 1–4, 40 rules). Part 4 ends with "Follow for
+part 5", so more parts are expected.
 
 Note: in part 2's thread the author pointed readers to an existing
 `deslop-ui` skill by @gwevans6 (github.com/gwevans/skills). This skill is an
@@ -28,7 +29,7 @@ repo too when updating, in case it tracks new parts faster.
    video: intro/outro list of 10, then one slide per rule with a mock-UI
    example. Extract rule titles + what the bad/good examples show.
 2. Add the post to the table above with its date and rule range
-   (`P4.1–P4.10`, etc.), and bump "Last synced".
+   (`P5.1–P5.10`, etc.), and bump "Last synced".
 3. For each new rule, add an entry (Slop / Fix / Grep where useful) to the
    matching thematic reference file — or a new reference file if it starts a
    new theme. Keep the author's rule title as the heading.
