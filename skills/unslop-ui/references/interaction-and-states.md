@@ -71,3 +71,29 @@ Everything else: secondary/outline, ghost, or menu items. In dialogs, the
 confirming action is primary and Cancel is quiet. If two actions truly
 compete, the view probably needs splitting, not two primaries.
 **Test:** squint — the eye should land on exactly one button.
+
+## P4.2 — No toast for the obvious
+
+**Slop:** a "✓ Success! Setting updated successfully." toast for flipping a
+toggle whose new state is already visible on screen. Feedback about
+feedback.
+**Fix:** if the result is visible where the user acted (toggle state,
+inline edit, item removed from the list), that is the confirmation — no
+toast. Reserve toasts for results the user cannot see: background/async
+completion, actions whose effect is elsewhere, or failures. Never toast
+"successfully" — the word is filler (see P1.2).
+**Grep:** toast calls on toggle/switch handlers; `successfully` in toast
+strings.
+
+## P4.8 — Stop fading everything in
+
+**Slop:** every section/element fading-and-rising in on load with staggered
+delays, so the page starts blank and assembles itself — motion as
+decoration, and content the user came for arrives last.
+**Fix:** content is simply there on load. Animation is for state changes
+the user caused (open/close, add/remove, navigation continuity), kept
+short and purposeful. If an entrance animation exists at all, it must not
+delay reading or clicking, and must respect `prefers-reduced-motion`.
+**Grep:** `animate-` fade/slide utilities on page sections, staggered
+`animation-delay`/`transition-delay` chains, scroll-reveal libraries on
+above-the-fold content.

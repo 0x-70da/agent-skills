@@ -1,6 +1,6 @@
 ---
 name: unslop-ui
-description: Audit and fix AI-generated-looking website UI ("AI slop") — purple gradients and glows, emoji/sparkle icons, colored left borders, eyebrow labels, nested modals and borders, buzzword copy, fake live dots, invented numbers, inconsistent formats, too many font sizes, multiple primary buttons, layout shift, and other decoration that carries no meaning. Use this skill whenever the user says a UI looks AI-generated, generic, overdesigned, cluttered, or "slop", asks to unslop, clean up, simplify, or polish a page's design, or when reviewing/finishing any AI-built frontend before shipping. Use it even when the user only says "make it look less AI" or "this looks off, fix the design".
+description: Audit and fix AI-generated-looking website UI ("AI slop") — purple gradients and glows, emoji/sparkle icons, colored left borders, eyebrow labels, nested modals and borders, grid backgrounds, fade-in-everything animation, buzzword copy, fake live dots, invented numbers, generic "something went wrong" errors, success toasts for obvious actions, inconsistent formats, too many font sizes, multiple primary buttons, layout shift, and other decoration that carries no meaning. Use this skill whenever the user says a UI looks AI-generated, generic, overdesigned, cluttered, or "slop", asks to unslop, clean up, simplify, or polish a page's design, or when reviewing/finishing any AI-built frontend before shipping. Use it even when the user only says "make it look less AI" or "this looks off, fix the design".
 ---
 
 # Unslop UI
@@ -11,8 +11,8 @@ meaning. This skill removes those tells. The method is mostly **deletion and
 consistency**, not redesign: keep the product, the brand, and the design
 system; cut everything that does not inform, distinguish, or enable an action.
 
-The 30 rules below come from @gkurttech's "How to unslop your UI" series
-(parts 1–3). Rule IDs like `P2.1` mean part 2, rule 1. Full detail per rule
+The 40 rules below come from @gkurttech's "How to unslop your UI" series
+(parts 1–4). Rule IDs like `P2.1` mean part 2, rule 1. Full detail per rule
 is in the reference files; provenance and how to sync future parts is in
 `references/sources-and-updates.md`.
 
@@ -50,6 +50,9 @@ is in the reference files; provenance and how to sync future parts is in
     is what makes it look designed.
 12. Never "fix" slop by adding more design. If a fix adds an element, a
     color, or a sentence, it is probably wrong. Delete first, then align.
+13. Never toast the obvious, and never hide behind "Oops! Something went
+    wrong". Visible state is its own confirmation; errors name the specific
+    cause and the next action.
 
 ## Workflow
 
@@ -88,13 +91,14 @@ is in the reference files; provenance and how to sync future parts is in
    intentionally left (real brand elements, real live state) so the user can
    overrule. Do not claim a visual fix you did not render and see.
 
-## The 30 rules, grouped
+## The 40 rules, grouped
 
 **Decoration that means nothing** — `references/decoration-and-color.md`
 - P1.1 No colored left borders · P2.1 No glows or gradients · P2.2 Emoji are
   not icons · P2.4 No eyebrow labels · P2.8 Avoid unusual characters ·
   P3.1 Don't draw your photos · P3.2 Never use the sparkles icon ·
-  P3.8 Use fewer borders
+  P3.8 Use fewer borders · P4.5 No arrows on buttons · P4.7 No grid
+  backgrounds · P4.9 Number only real steps
 
 **Color and state must be earned** — `references/decoration-and-color.md`
 - P1.6 Badges are for exceptions · P2.3 No fake live dots ·
@@ -103,17 +107,20 @@ is in the reference files; provenance and how to sync future parts is in
 **Copy and data honesty** — `references/copy-and-data.md`
 - P1.2 Delete extra text · P1.4 Write plain copy · P1.5 Critique it, then
   delete more · P2.6 Buttons name the action · P2.9 Don't invent numbers ·
-  P3.3 Write dates and numbers one way · P3.7 Delete AI words
+  P3.3 Write dates and numbers one way · P3.7 Delete AI words ·
+  P4.3 Say what went wrong · P4.6 Use words customers know
 
 **Consistency** — `references/layout-and-consistency.md`
 - P1.10 Use one skeleton · P2.7 Use fewer font sizes · P2.10 Reuse
   components · P3.9 Keep every page the same width · P3.10 Align everything
-  exactly
+  exactly · P4.1 Make it feel like one app · P4.4 Line up your numbers ·
+  P4.10 Match nested corners
 
 **Interaction and structure** — `references/interaction-and-states.md`
 - P1.3 Never nest modals · P1.7 No layout shift · P1.8 Make the full row
   clickable · P1.9 Study real apps · P2.5 Fix your scrollbar ·
-  P3.5 Highlight rows on hover · P3.6 One primary button
+  P3.5 Highlight rows on hover · P3.6 One primary button ·
+  P4.2 No toast for the obvious · P4.8 Stop fading everything in
 
 ## Judgment calls
 
