@@ -87,3 +87,33 @@ input, chip each pick a step and keep it everywhere). When a card is
 rounded, its image/media corners are rounded to match.
 **Grep:** mixed `rounded-*` values on sibling buttons/cards; images inside
 rounded containers without their own rounding/overflow clipping.
+
+## P5.1 — One strong visual anchor
+
+**Slop:** an event/product page that is all text — stats rows and stacked
+sections of paragraphs, nothing for the eye to land on. The opposite
+failure from decoration overload: no focal point at all.
+**Fix:** one dominant visual (a real photo, P3.1) carrying the page, with
+the title, key fact, and action in a compact strip. Detail sections still
+exist below; they just stop competing with the anchor. One anchor per
+view — if everything is emphasized, nothing is (same logic as P3.6).
+
+## P5.5 — Don't squeeze text
+
+**Slop:** labels/descriptions crushed into a narrow column, wrapping to
+many lines, because an oversized control (wide segmented control, big
+button group) eats the row.
+**Fix:** text gets the width it needs; shrink the control (a compact
+dropdown instead of a segmented control) or stack control under text.
+Rows should fit more, not less, after the fix. If a description wraps past
+two lines in a settings row, the layout — not the copy — is wrong first.
+
+## P5.8 — Group related things
+
+**Slop:** uniform spacing between every element, related or not, so a form
+reads as one undifferentiated column and grouping must be inferred from
+labels alone.
+**Fix:** spacing encodes structure: tight gaps inside a group, a clearly
+larger gap between groups and before the primary action. Proximity is the
+cheapest grouping tool — use it before adding borders (P3.8) or headings.
+**Test:** squint — the groups should be visible from whitespace alone.

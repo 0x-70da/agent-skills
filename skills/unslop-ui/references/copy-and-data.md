@@ -98,3 +98,14 @@ retrieval") that users must decode. Extends P1.4.
 as human time ("5 minutes left", not "04:57"), states as plain outcomes,
 buttons as the action the user intends. If a term needs a tooltip to
 explain, rename it instead.
+
+## P5.7 — Skip the greeting
+
+**Slop:** "Good morning, Dave! 👋 Here's what's happening today." — a big
+greeting block pushing the actual work below the fold. Friendly filler
+(P1.2) wearing a name tag.
+**Fix:** lead with a useful summary of the work itself ("5 repairs
+today"), then the work. The user's name and a wave emoji add no
+information; a count, a status, or the next action does. Greetings belong
+in onboarding, not on every dashboard load.
+**Grep:** `Good morning|Good afternoon|Welcome back` in dashboard headers.
