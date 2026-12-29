@@ -140,3 +140,50 @@ when nothing is sequential — the numbers imply an order that does not exist.
 works" 1-2-3), ranked lists, ordered instructions. Feature lists get plain
 headings. Same logic as badges (P1.6): a marker used everywhere means
 nothing.
+
+## P5.2 — Beige is the new AI slop
+
+**Slop:** the cream/beige landing page with a serif headline and a
+terracotta button — the "tasteful" default every AI now reaches for after
+purple gradients (P2.1) got called out. A palette chosen because it is
+safe, not because it is the product's.
+**Fix:** commit to an actual palette and type voice that fit this product
+(dark green + lime, navy + yellow, plain white + blue — anything chosen,
+not defaulted). If beige/serif/terracotta is genuinely the brand, keep it;
+the tell is that it appears regardless of what the product is.
+**Test:** swap the logo for a competitor's — if the page still works
+unchanged, the design says nothing about this product.
+
+## P5.4 — No separator characters
+
+**Slop:** metadata crammed into one string joined by "•" and "|"
+("2 beds • 64 m² • Floor 3 | $1,450 per month • Free from Feb 1").
+Extends P2.8: layout should do this job.
+**Fix:** let structure separate: title on its own line, specs as spaced
+columns or a muted second line, price aligned in its column (P4.4),
+availability as its own line. Separator characters in a string mean the
+layout gave up.
+**Grep:** `•` and `|` inside rendered metadata strings (not in prose).
+
+## P5.9 — Change the default font and icons
+
+**Slop:** the untouched default sans (Inter/system) plus the default thin
+outline icon set on every product, whatever its audience — a kids' swim
+school that looks like a dev tool.
+**Fix:** pick a typeface and icon style with some character that fit the
+product, and apply them consistently. This is the positive side of P5.2:
+identity comes from deliberate choices. Keep readability and one icon
+style/weight (P2.2 still applies — characterful, not emoji).
+**Note:** inside dense app UI, a neutral font is often right; this rule
+bites hardest on marketing pages and consumer products where the default
+look is the whole identity.
+
+## P5.10 — Show logos, skip the names
+
+**Slop:** an integrations/connect list as rows of plain text names, each
+with its own "Connect" button, when every entry has a logo users
+recognize faster than the word.
+**Fix:** a grid of logo tiles; the logo is the label and the tile is the
+target. Keep names available for accessibility (alt text / aria-label)
+and for genuinely unknown brands. Same deletion logic as P1.2: remove
+what the visual already says.

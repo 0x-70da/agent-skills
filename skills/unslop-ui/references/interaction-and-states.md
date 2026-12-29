@@ -97,3 +97,24 @@ delay reading or clicking, and must respect `prefers-reduced-motion`.
 **Grep:** `animate-` fade/slide utilities on page sections, staggered
 `animation-delay`/`transition-delay` chains, scroll-reveal libraries on
 above-the-fold content.
+
+## P5.3 — Keep filters in the URL
+
+**Slop:** filter/search/sort state living only in page state — refresh
+loses it, the link can't be shared, back button breaks expectations, and
+the list may not even match the selected filters.
+**Fix:** filters, search query, sort, and pagination go in the URL query
+string (`?dogs=yes&max=10km`), read on load and updated on change. The URL
+is the state: shareable, bookmarkable, refresh-safe. Verify the results
+actually match the filters shown.
+**Grep:** filter state in `useState` with no search-params sync.
+
+## P5.6 — Put controls next to what they change
+
+**Slop:** a "Quick actions" bar at the top collecting every button
+(Change plan / Replace card / Edit address / Add member) far from the
+sections they affect, so users map buttons to sections by guessing.
+**Fix:** each control sits inline with its section/row (Plan [Change],
+Payment [Replace]). Proximity says what the button acts on; no mapping
+needed. A global actions bar is only for actions that are genuinely
+global.

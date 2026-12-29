@@ -1,6 +1,6 @@
 # Audit checklist
 
-Run through all 40 rules for the pages/components in scope. Mark each
+Run through all 50 rules for the pages/components in scope. Mark each
 **pass**, **fix** (with file/component), or **n/a**. A rule passes only when
 checked on the rendered UI, not just in code.
 
@@ -17,6 +17,10 @@ checked on the rendered UI, not just in code.
 - [ ] P4.5 No arrows on buttons (↗ external and › row chevrons excepted)
 - [ ] P4.7 No grid/dot-pattern backgrounds
 - [ ] P4.9 Numbers only on real steps, not feature lists
+- [ ] P5.2 Palette/type chosen for this product, not beige-serif default
+- [ ] P5.4 No • / | separator strings; layout does the separating
+- [ ] P5.9 Font and icons deliberately chosen, not untouched defaults
+- [ ] P5.10 Recognizable logos shown as tiles, names not repeated
 - [ ] P1.6 Badges only on exceptions; normal states plain
 - [ ] P2.3 Live dots/pills only on genuinely live items, from real data
 - [ ] P3.4 Every colored element encodes meaning; rest is neutral
@@ -32,6 +36,7 @@ checked on the rendered UI, not just in code.
 - [ ] P3.7 No AI buzzwords (supercharge, seamlessly, elevate, unlock…)
 - [ ] P4.3 Errors name the specific cause and next action (no "Oops!")
 - [ ] P4.6 Labels in words customers know, no internal jargon
+- [ ] P5.7 No greeting block; page leads with the work/summary
 
 ## Layout and consistency
 
@@ -43,6 +48,9 @@ checked on the rendered UI, not just in code.
 - [ ] P4.1 Screens share headers, rows, buttons — feels like one app
 - [ ] P4.4 Numeric columns right-aligned, decimals lined up
 - [ ] P4.10 Nested corners concentric; one radius scale
+- [ ] P5.1 One strong visual anchor per view
+- [ ] P5.5 Text not squeezed by oversized controls
+- [ ] P5.8 Spacing groups related things (tight within, wide between)
 
 ## Interaction and structure
 
@@ -55,6 +63,8 @@ checked on the rendered UI, not just in code.
 - [ ] P3.6 Exactly one primary button per view/section
 - [ ] P4.2 No toast for results already visible on screen
 - [ ] P4.8 No fade-in-everything entrance animation
+- [ ] P5.3 Filters/search/sort state kept in the URL
+- [ ] P5.6 Controls sit next to what they change
 
 ## Fast grep sweep (candidates, confirm visually)
 
